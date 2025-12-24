@@ -16,25 +16,6 @@ GreenTrack is a relational database system designed for **environmental monitori
 - SQL Server Management Studio (SSMS)
 - SQL scripts for database creation, data insertion, and queries
 
-## Folder Structure
-GreenTrack-Environmental-Database/
-│
-├── database/
-│ ├── 01_create_database.sql
-│ ├── 02_tables_constraints.sql
-│ ├── 03_insert_sample_data.sql
-│ ├── 04_procedures_triggers.sql
-│ ├── 05_queries.sql
-│
-├── diagrams/
-│ 
-├── docs/
-│ ├── Data_Model_Explanation.pdf
-│ ├── Relational_Schema_and_3NF.pdf
-│ └── Test_Plan_and_Test_Cases.pdf
-│
-└── README.md
-
 ## How to Run
 1. Open **SQL Server Management Studio (SSMS)**.
 2. Create a new database.
